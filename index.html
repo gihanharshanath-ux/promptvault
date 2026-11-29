@@ -1,0 +1,828 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PromptVault Pro | 114 Tested AI Prompts for Professionals</title>
+<meta name="description" content="114 tested AI prompts for ChatGPT, Claude, Gemini & Midjourney. For finance, Excel, teachers, creators, marketers & developers.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%234f46e5'><path d='M13 2L3 14h7v8l10-12h-7z'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      fontFamily: { sans:['Inter','system-ui','sans-serif'], mono:['JetBrains Mono','monospace'] },
+      colors: { brand: { 50:'#eef2ff',100:'#e0e7ff',200:'#c7d2fe',300:'#a5b4fc',400:'#818cf8',500:'#6366f1',600:'#4f46e5',700:'#4338ca',800:'#3730a3',900:'#312e81',950:'#1e1b4b' } },
+      animation: { fadeIn:'fadeIn 0.2s ease-out', slideUp:'slideUp 0.35s cubic-bezier(0.16,1,0.3,1)' },
+      keyframes: {
+        fadeIn: {'0%':{opacity:0},'100%':{opacity:1}},
+        slideUp: {'0%':{opacity:0,transform:'translateY(14px)'},'100%':{opacity:1,transform:'translateY(0)'}}
+      }
+    }
+  }
+}
+</script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased flex flex-col min-h-screen">
+
+<!-- HEADER -->
+<header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex justify-between items-center h-16">
+      <a href="#" class="flex items-center gap-2.5 group">
+        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-brand-600 to-indigo-700 flex items-center justify-center text-white shadow-md">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+        </div>
+        <div>
+          <span class="text-xl font-extrabold text-slate-900">PromptVault<span class="text-brand-600">Pro</span></span>
+          <span class="hidden sm:inline-block ml-2 text-[11px] font-semibold uppercase tracking-wider bg-slate-100 text-slate-600 px-2 py-0.5 rounded-full">Verified</span>
+        </div>
+      </a>
+      <nav class="hidden md:flex items-center space-x-6 text-sm font-medium text-slate-600">
+        <a href="#directory" onclick="selectCategory('All Prompts')" class="hover:text-brand-600">Directory</a>
+        <a href="#directory" onclick="selectCategory('Business & Finance')" class="hover:text-brand-600">Finance</a>
+        <a href="#directory" onclick="selectCategory('Excel & Spreadsheets')" class="hover:text-brand-600">Excel</a>
+        <a href="#directory" onclick="selectCategory('Teachers & Education')" class="hover:text-brand-600">Education</a>
+        <a href="#seo-guide" class="hover:text-brand-600">Guide</a>
+      </nav>
+      <div class="flex items-center gap-2">
+        <button onclick="openModal('submitModal')" class="hidden sm:inline-flex items-center gap-1.5 bg-slate-900 hover:bg-slate-800 text-white text-sm font-semibold px-4 py-2.5 rounded-xl">
+          <svg class="w-4 h-4 text-brand-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/></svg>
+          Submit
+        </button>
+        <button id="mobileMenuBtn" onclick="toggleMobileMenu()" class="md:hidden p-2 rounded-xl text-slate-600 hover:bg-slate-100" aria-label="Menu" aria-expanded="false">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+    <div id="mobileMenu" class="hidden md:hidden pb-4 border-t border-slate-200 mt-1">
+      <nav class="flex flex-col gap-1 pt-3 text-sm font-medium text-slate-700">
+        <a href="#directory" onclick="selectCategory('All Prompts');toggleMobileMenu()" class="px-3 py-2.5 rounded-lg hover:bg-slate-100">Directory</a>
+        <a href="#directory" onclick="selectCategory('Business & Finance');toggleMobileMenu()" class="px-3 py-2.5 rounded-lg hover:bg-slate-100">Finance</a>
+        <a href="#directory" onclick="selectCategory('Excel & Spreadsheets');toggleMobileMenu()" class="px-3 py-2.5 rounded-lg hover:bg-slate-100">Excel</a>
+        <a href="#directory" onclick="selectCategory('Teachers & Education');toggleMobileMenu()" class="px-3 py-2.5 rounded-lg hover:bg-slate-100">Education</a>
+        <a href="#directory" onclick="selectCategory('Video & Content Creators');toggleMobileMenu()" class="px-3 py-2.5 rounded-lg hover:bg-slate-100">Creators</a>
+        <a href="#directory" onclick="selectCategory('Marketing & SEO');toggleMobileMenu()" class="px-3 py-2.5 rounded-lg hover:bg-slate-100">Marketing</a>
+        <a href="#directory" onclick="selectCategory('Coding & Tech');toggleMobileMenu()" class="px-3 py-2.5 rounded-lg hover:bg-slate-100">Coding</a>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="relative overflow-hidden bg-gradient-to-b from-white via-slate-50 to-slate-50 pt-12 pb-12 sm:pt-16 sm:pb-16 border-b border-slate-200/80">
+  <div aria-hidden="true" class="pointer-events-none absolute -top-24 -right-24 w-96 h-96 bg-brand-200/40 rounded-full blur-3xl"></div>
+  <div class="relative max-w-4xl mx-auto px-4 text-center">
+    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-50 border border-brand-100 text-brand-700 text-xs sm:text-sm font-semibold mb-6">
+      <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+      <span id="heroTrustPill">114 Verified Prompts • GPT-4o, Claude 3.7, Gemini & Midjourney</span>
+    </div>
+    <h1 class="text-3xl sm:text-5xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">
+      Enterprise-Grade AI Prompts for <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-600 to-indigo-500">Real Professionals</span>
+    </h1>
+    <p class="text-base sm:text-lg text-slate-600 max-w-2xl mx-auto mb-6 leading-relaxed">
+      Stop wasting hours tweaking generic outputs. Copy, customize, and deploy 114 battle-tested prompt frameworks for analysts, Excel power users, educators, creators, marketers, and developers.
+    </p>
+    <div class="flex flex-col sm:flex-row items-center justify-center gap-3 mb-8">
+      <a href="#directory" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-brand-600 hover:bg-brand-700 text-white text-sm font-semibold px-6 py-3 rounded-xl shadow-lg shadow-brand-600/20 active:scale-95">
+        Browse All Prompts →
+      </a>
+      <a href="#seo-guide" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white border border-slate-300 hover:border-brand-400 text-slate-700 text-sm font-semibold px-6 py-3 rounded-xl">
+        How It Works
+      </a>
+    </div>
+    <div class="max-w-2xl mx-auto relative">
+      <div class="relative flex items-center">
+        <label for="searchInput" class="sr-only">Search prompts</label>
+        <svg class="w-5 h-5 text-slate-400 absolute left-4 pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+        <input type="text" id="searchInput" oninput="handleSearch()" placeholder="Search by keyword, role, or AI tool..." class="w-full pl-12 pr-24 py-4 bg-white border border-slate-300 rounded-2xl text-slate-900 placeholder-slate-400 shadow-lg shadow-slate-200/50 focus:outline-none focus:ring-2 focus:ring-brand-600 text-sm sm:text-base">
+        <button id="clearSearchBtn" onclick="clearSearch()" class="hidden absolute right-3 px-3 py-1.5 text-xs font-semibold text-slate-500 hover:text-slate-800 bg-slate-100 rounded-lg">Clear</button>
+      </div>
+      <div class="flex flex-wrap items-center justify-center gap-2 mt-3 text-xs text-slate-500">
+        <span>Popular:</span>
+        <button onclick="quickSearch('Excel')" class="hover:text-brand-600 underline">Excel</button>
+        <span>•</span>
+        <button onclick="quickSearch('Cash Flow')" class="hover:text-brand-600 underline">Finance</button>
+        <span>•</span>
+        <button onclick="quickSearch('Lesson')" class="hover:text-brand-600 underline">Education</button>
+        <span>•</span>
+        <button onclick="quickSearch('SEO')" class="hover:text-brand-600 underline">SEO</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ADSENSE TOP -->
+<div class="max-w-7xl mx-auto px-4 my-8">
+  <div class="bg-slate-100/90 border border-dashed border-slate-300 rounded-2xl p-4 flex flex-col items-center justify-center text-center min-h-[110px]">
+    <span class="text-[10px] font-semibold uppercase tracking-widest text-slate-400 mb-1.5">Advertisement</span>
+    <div class="w-full max-w-[728px] h-[90px] bg-white rounded-xl border border-slate-200 flex items-center justify-center text-slate-400 text-xs">Google AdSense Responsive Banner (728×90)</div>
+  </div>
+</div>
+
+<!-- MAIN -->
+<main id="directory" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex-grow">
+  <div class="mb-6">
+    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-3">
+      <h2 class="text-sm font-bold uppercase tracking-wider text-slate-500">Filter by Profession</h2>
+      <div class="flex flex-wrap items-center gap-2.5">
+        <select id="modelFilter" onchange="handleModelFilter()" aria-label="Filter by AI model" class="px-3 py-1.5 bg-white border border-slate-300 rounded-xl text-xs font-semibold text-slate-700 focus:outline-none focus:ring-2 focus:ring-brand-600">
+          <option value="All Models">All AI Models</option>
+          <option value="ChatGPT">ChatGPT / GPT-4o</option>
+          <option value="Claude">Claude 3.7 Sonnet</option>
+          <option value="Gemini">Google Gemini Pro</option>
+          <option value="Visual">Midjourney / Video AI</option>
+        </select>
+        <button id="savedFilterBtn" onclick="toggleSavedFilter()" class="inline-flex items-center gap-1.5 px-3 py-1.5 bg-white border border-slate-300 hover:border-amber-400 rounded-xl text-xs font-semibold text-slate-700" aria-pressed="false">
+          <svg class="w-3.5 h-3.5 text-amber-500" fill="currentColor" viewBox="0 0 20 20"><path d="M5 4a2 2 0 012-2h6a2 2 0 012 2v14l-5-2.5L5 18V4z"/></svg>
+          <span>Saved (<span id="savedCountBadge">0</span>)</span>
+        </button>
+        <span id="resultCount" class="text-xs font-semibold text-slate-600 bg-slate-200/80 px-3 py-1.5 rounded-xl">Loading...</span>
+      </div>
+    </div>
+    <div id="categoryContainer" class="flex flex-wrap gap-2"></div>
+  </div>
+
+  <div id="promptGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-8"></div>
+
+  <div id="paginationBar" class="flex flex-col sm:flex-row items-center justify-between gap-4 bg-white p-4 rounded-2xl border border-slate-200 shadow-sm mb-12">
+    <span id="paginationSummary" class="text-xs font-medium text-slate-700">Page 1</span>
+    <div id="paginationButtons" class="flex flex-wrap items-center justify-center gap-1.5"></div>
+  </div>
+
+  <div id="emptyState" class="hidden text-center py-16 px-4 bg-white rounded-2xl border border-slate-200 mb-12">
+    <div class="w-14 h-14 bg-slate-100 rounded-full flex items-center justify-center mx-auto mb-4 text-slate-400">
+      <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.172 16.172a4 4 0 015.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+    </div>
+    <h3 class="text-lg font-bold text-slate-900 mb-1">No matching prompts</h3>
+    <p class="text-sm text-slate-500 mb-5">Try adjusting your filters.</p>
+    <button onclick="resetFilters()" class="px-5 py-2.5 bg-brand-600 hover:bg-brand-700 text-white text-sm font-semibold rounded-xl">Reset Filters</button>
+  </div>
+
+  <div class="my-12">
+    <div class="bg-slate-100/90 border border-dashed border-slate-300 rounded-2xl p-5 flex flex-col items-center justify-center text-center">
+      <span class="text-[10px] font-semibold uppercase tracking-widest text-slate-400 mb-2">Advertisement</span>
+      <div class="w-full max-w-[970px] min-h-[100px] bg-white rounded-xl border border-slate-200 flex items-center justify-center text-slate-400 text-xs">AdSense In-Feed Ad Unit</div>
+    </div>
+  </div>
+
+  <article id="seo-guide" class="bg-white rounded-3xl border border-slate-200 p-6 sm:p-10 mb-16 shadow-sm">
+    <div class="max-w-3xl mx-auto">
+      <span class="inline-block text-xs font-bold uppercase tracking-wider text-brand-600 bg-brand-50 px-3 py-1 rounded-full mb-3">Prompt Engineering Guide</span>
+      <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mb-4">How to Use These AI Prompts Effectively</h2>
+      <p class="text-slate-600 leading-relaxed mb-6">Modern LLMs like GPT-4o, Claude 3.7 Sonnet, and Gemini are powerful — yet most professionals get generic answers due to underspecified instructions. Every template here uses structured prompt engineering.</p>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 my-8">
+        <div class="bg-slate-50 p-5 rounded-2xl border border-slate-100">
+          <h3 class="font-bold text-slate-900 mb-2 flex items-center gap-2"><span class="w-6 h-6 rounded-lg bg-brand-600 text-white text-xs flex items-center justify-center font-bold">1</span>Expert Persona</h3>
+          <p class="text-sm text-slate-600">Starting with <em>"Act as a Senior Analyst"</em> activates domain vocabulary and rigor.</p>
+        </div>
+        <div class="bg-slate-50 p-5 rounded-2xl border border-slate-100">
+          <h3 class="font-bold text-slate-900 mb-2 flex items-center gap-2"><span class="w-6 h-6 rounded-lg bg-brand-600 text-white text-xs flex items-center justify-center font-bold">2</span>Customize Variables</h3>
+          <p class="text-sm text-slate-600">Use <strong>Customize &amp; Copy</strong> to replace <code class="text-xs bg-slate-200 px-1 rounded">[Brackets]</code>.</p>
+        </div>
+        <div class="bg-slate-50 p-5 rounded-2xl border border-slate-100">
+          <h3 class="font-bold text-slate-900 mb-2 flex items-center gap-2"><span class="w-6 h-6 rounded-lg bg-brand-600 text-white text-xs flex items-center justify-center font-bold">3</span>Enforce Constraints</h3>
+          <p class="text-sm text-slate-600">Prompts specify tables, tone, and constraints so output is ready to use.</p>
+        </div>
+        <div class="bg-slate-50 p-5 rounded-2xl border border-slate-100">
+          <h3 class="font-bold text-slate-900 mb-2 flex items-center gap-2"><span class="w-6 h-6 rounded-lg bg-brand-600 text-white text-xs flex items-center justify-center font-bold">4</span>Iterate</h3>
+          <p class="text-sm text-slate-600">Treat output as a strong 80% draft, then refine.</p>
+        </div>
+      </div>
+    </div>
+  </article>
+</main>
+
+<!-- FOOTER -->
+<footer class="bg-slate-900 text-slate-300 border-t border-slate-800">
+  <div class="max-w-7xl mx-auto px-4 py-12">
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-8 pb-8 border-b border-slate-800">
+      <div class="md:col-span-2">
+        <div class="flex items-center gap-2 mb-3">
+          <div class="w-8 h-8 rounded-lg bg-brand-600 flex items-center justify-center text-white">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+          </div>
+          <span class="text-lg font-extrabold text-white">PromptVault<span class="text-brand-400">Pro</span></span>
+        </div>
+        <p class="text-sm text-slate-400 max-w-md">The premier curated directory of tested AI prompts and workflow templates for professionals worldwide.</p>
+      </div>
+      <div>
+        <h4 class="text-xs font-bold uppercase tracking-wider text-white mb-3">Categories</h4>
+        <ul class="space-y-2 text-sm text-slate-400">
+          <li><a href="#directory" onclick="selectCategory('Business & Finance')" class="hover:text-white">Business</a></li>
+          <li><a href="#directory" onclick="selectCategory('Excel & Spreadsheets')" class="hover:text-white">Excel</a></li>
+          <li><a href="#directory" onclick="selectCategory('Teachers & Education')" class="hover:text-white">Education</a></li>
+          <li><a href="#directory" onclick="selectCategory('Video & Content Creators')" class="hover:text-white">Creators</a></li>
+          <li><a href="#directory" onclick="selectCategory('Marketing & SEO')" class="hover:text-white">Marketing</a></li>
+          <li><a href="#directory" onclick="selectCategory('Coding & Tech')" class="hover:text-white">Coding</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="text-xs font-bold uppercase tracking-wider text-white mb-3">Legal</h4>
+        <ul class="space-y-2 text-sm text-slate-400">
+          <li><button onclick="openLegalModal('about')" class="hover:text-white">About</button></li>
+          <li><button onclick="openLegalModal('contact')" class="hover:text-white">Contact</button></li>
+          <li><button onclick="openLegalModal('privacy')" class="hover:text-white">Privacy</button></li>
+          <li><button onclick="openLegalModal('terms')" class="hover:text-white">Terms</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-slate-500">
+      <p>&copy; <span id="yearSpan"></span> PromptVault Pro.</p>
+      <p>Not affiliated with OpenAI, Anthropic, Google, or Midjourney.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- CUSTOMIZE MODAL -->
+<div id="customizeModal" role="dialog" aria-modal="true" aria-labelledby="customModalTitle" class="hidden fixed inset-0 z-50 overflow-y-auto bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4">
+  <div class="bg-white rounded-3xl max-w-2xl w-full shadow-2xl border border-slate-200 overflow-hidden animate-slideUp">
+    <div class="px-6 py-4 bg-slate-50 border-b border-slate-200 flex items-center justify-between">
+      <div>
+        <span id="customModalCategory" class="text-[11px] font-bold uppercase tracking-wider text-brand-600">Category</span>
+        <h3 id="customModalTitle" class="text-lg font-bold text-slate-900">Customize</h3>
+      </div>
+      <button onclick="closeModal('customizeModal')" class="p-2 rounded-xl text-slate-400 hover:text-slate-700 hover:bg-slate-200/60" aria-label="Close">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <div class="p-6 space-y-5 max-h-[80vh] overflow-y-auto">
+      <div id="variableInputsContainer" class="space-y-3"></div>
+      <div>
+        <div class="flex items-center justify-between mb-2">
+          <label for="customPromptPreview" class="text-xs font-bold uppercase tracking-wider text-slate-500">Live Preview</label>
+          <span id="unfilledWarning" class="hidden text-[11px] font-semibold text-amber-600"></span>
+        </div>
+        <textarea id="customPromptPreview" rows="7" readonly class="w-full p-4 bg-slate-900 text-slate-100 font-mono text-xs sm:text-sm rounded-2xl border border-slate-700 leading-relaxed"></textarea>
+      </div>
+      <div class="flex flex-col sm:flex-row justify-end gap-3 pt-2">
+        <button onclick="closeModal('customizeModal')" class="px-4 py-2.5 rounded-xl border border-slate-300 text-slate-700 text-sm font-semibold hover:bg-slate-50">Cancel</button>
+        <button onclick="copyCustomizedPrompt()" class="px-6 py-2.5 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-sm font-semibold shadow-md flex items-center justify-center gap-2">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
+          Copy Customized
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SUBMIT MODAL -->
+<div id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitModalTitle" class="hidden fixed inset-0 z-50 overflow-y-auto bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4">
+  <div class="bg-white rounded-3xl max-w-lg w-full shadow-2xl border border-slate-200 overflow-hidden animate-slideUp">
+    <div class="px-6 py-4 bg-slate-50 border-b border-slate-200 flex items-center justify-between">
+      <h3 id="submitModalTitle" class="text-lg font-bold text-slate-900">Submit a Prompt</h3>
+      <button onclick="closeModal('submitModal')" class="p-2 rounded-xl text-slate-400 hover:text-slate-700 hover:bg-slate-200/60" aria-label="Close">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <form id="submitPromptForm" onsubmit="handlePromptSubmission(event)" class="p-6 space-y-4">
+      <div>
+        <label for="newTitle" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1">Title *</label>
+        <input type="text" id="newTitle" required maxlength="120" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-brand-600 focus:outline-none">
+      </div>
+      <div class="grid grid-cols-2 gap-4">
+        <div>
+          <label for="newCategory" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1">Category *</label>
+          <select id="newCategory" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white"></select>
+        </div>
+        <div>
+          <label for="newModel" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1">Model *</label>
+          <select id="newModel" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white">
+            <option>ChatGPT (GPT-4o)</option><option>Claude 3.7 Sonnet</option><option>Google Gemini Pro</option><option>Midjourney v6</option>
+          </select>
+        </div>
+      </div>
+      <div>
+        <label for="newDesc" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1">Description *</label>
+        <input type="text" id="newDesc" required maxlength="200" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm">
+      </div>
+      <div>
+        <label for="newPromptText" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1">Prompt *</label>
+        <textarea id="newPromptText" required rows="5" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 font-mono text-xs"></textarea>
+      </div>
+      <div class="flex justify-end gap-3 pt-2">
+        <button type="button" onclick="closeModal('submitModal')" class="px-4 py-2.5 rounded-xl border border-slate-300 text-slate-700 text-sm font-semibold">Cancel</button>
+        <button type="submit" class="px-5 py-2.5 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-sm font-semibold">Publish</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- LEGAL MODAL -->
+<div id="legalModal" role="dialog" aria-modal="true" aria-labelledby="legalModalTitle" class="hidden fixed inset-0 z-50 overflow-y-auto bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4">
+  <div class="bg-white rounded-3xl max-w-2xl w-full shadow-2xl border border-slate-200 overflow-hidden animate-slideUp">
+    <div class="px-6 py-4 bg-slate-50 border-b border-slate-200 flex items-center justify-between">
+      <h3 id="legalModalTitle" class="text-lg font-bold text-slate-900">Legal</h3>
+      <button onclick="closeModal('legalModal')" class="p-2 rounded-xl text-slate-400 hover:text-slate-700 hover:bg-slate-200/60" aria-label="Close">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <div id="legalModalBody" class="p-6 text-sm text-slate-600 space-y-4 max-h-[70vh] overflow-y-auto leading-relaxed"></div>
+    <div class="px-6 py-3 bg-slate-50 border-t border-slate-200 flex justify-end">
+      <button onclick="closeModal('legalModal')" class="px-5 py-2 rounded-xl bg-slate-900 text-white text-sm font-semibold">Close</button>
+    </div>
+  </div>
+</div>
+
+<!-- TOAST -->
+<div id="toastNotification" role="status" aria-live="polite" class="fixed bottom-5 right-5 z-50 transform translate-y-20 opacity-0 transition-all duration-300 pointer-events-none">
+  <div class="bg-slate-900 text-white px-4 py-3 rounded-2xl shadow-xl border border-slate-700 flex items-center gap-2.5 text-sm font-medium">
+    <span class="w-5 h-5 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center">
+      <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
+    </span>
+    <span id="toastMessage">Copied!</span>
+  </div>
+</div>
+
+<!-- SCROLL TOP -->
+<button id="scrollTopBtn" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Scroll to top" class="fixed bottom-5 left-5 z-40 w-11 h-11 rounded-full bg-slate-900 text-white shadow-xl opacity-0 pointer-events-none transition-all hover:bg-brand-600">
+  <svg class="w-5 h-5 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 15l7-7 7 7"/></svg>
+</button>
+
+<!-- LOAD ALL PROMPT FILES -->
+<script src="prompts/business-finance.js"></script>
+<script src="prompts/excel-spreadsheets.js"></script>
+<script src="prompts/teachers-education.js"></script>
+<script src="prompts/video-creators.js"></script>
+<script src="prompts/marketing-seo.js"></script>
+<script src="prompts/coding-tech.js"></script>
+
+<!-- APP LOGIC -->
+<script>
+const STORAGE_SAVED = 'promptvault_saved_v1';
+const STORAGE_USER  = 'promptvault_user_v1';
+const PER_PAGE = 9;
+
+const categories = [
+  "All Prompts","Business & Finance","Excel & Spreadsheets","Teachers & Education",
+  "Video & Content Creators","Marketing & SEO","Coding & Tech"
+];
+
+let promptsData = [];
+let activeCategory = "All Prompts";
+let searchQuery = "";
+let modelFilterValue = "All Models";
+let showingSavedOnly = false;
+let currentPage = 1;
+let currentCustomizingPrompt = null;
+let lastFocusedBeforeModal = null;
+
+/* Storage */
+function getSaved(){ try{return JSON.parse(localStorage.getItem(STORAGE_SAVED)||'[]');}catch{return[];} }
+function setSaved(a){ try{localStorage.setItem(STORAGE_SAVED,JSON.stringify(a));}catch{} }
+function getUserPrompts(){ try{return JSON.parse(localStorage.getItem(STORAGE_USER)||'[]');}catch{return[];} }
+function setUserPrompts(a){ try{localStorage.setItem(STORAGE_USER,JSON.stringify(a));}catch{} }
+
+/* Security */
+function escapeHtml(s){
+  return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');
+}
+
+/* Init */
+function initApp(){
+  document.getElementById('yearSpan').textContent = new Date().getFullYear();
+  const basePrompts = window.PROMPTS || [];
+  const userPrompts = getUserPrompts();
+  promptsData = [...userPrompts, ...basePrompts];
+
+  // Populate submit form categories
+  const sel = document.getElementById('newCategory');
+  sel.innerHTML = categories.slice(1).map(c => `<option>${escapeHtml(c)}</option>`).join('');
+
+  document.getElementById('heroTrustPill').textContent =
+    `${promptsData.length} Verified Prompts • GPT-4o, Claude 3.7, Gemini & Midjourney`;
+
+  window.addEventListener('scroll', handleScroll);
+  window.addEventListener('resize', () => {
+    if(window.innerWidth >= 768){
+      document.getElementById('mobileMenu').classList.add('hidden');
+      document.getElementById('mobileMenuBtn').setAttribute('aria-expanded','false');
+    }
+  });
+
+  renderCategoryPills();
+  renderPromptCards();
+  updateSavedCount();
+}
+
+function toggleMobileMenu(){
+  const m = document.getElementById('mobileMenu');
+  const b = document.getElementById('mobileMenuBtn');
+  const hidden = m.classList.contains('hidden');
+  m.classList.toggle('hidden');
+  b.setAttribute('aria-expanded', hidden?'true':'false');
+}
+
+function handleScroll(){
+  const btn = document.getElementById('scrollTopBtn');
+  if(window.scrollY > 400){
+    btn.classList.remove('opacity-0','pointer-events-none');
+    btn.classList.add('opacity-100');
+  } else {
+    btn.classList.add('opacity-0','pointer-events-none');
+    btn.classList.remove('opacity-100');
+  }
+}
+
+function renderCategoryPills(){
+  const c = document.getElementById('categoryContainer');
+  const base = showingSavedOnly ? promptsData.filter(p => getSaved().includes(p.id)) : promptsData;
+  c.innerHTML = categories.map(cat => {
+    const isActive = cat === activeCategory;
+    const count = cat === 'All Prompts' ? base.length : base.filter(p => p.category === cat).length;
+    const cls = isActive
+      ? "bg-brand-600 text-white border-brand-600 shadow-sm"
+      : "bg-white text-slate-700 border-slate-200 hover:border-brand-300 hover:bg-brand-50/50";
+    return `<button onclick="selectCategory('${cat.replace(/'/g,"\\'")}')" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold border transition-all ${cls}">${escapeHtml(cat)} <span class="ml-1 opacity-70">(${count})</span></button>`;
+  }).join('');
+}
+
+function selectCategory(cat){ activeCategory = cat; currentPage = 1; renderCategoryPills(); renderPromptCards(); }
+
+function handleSearch(){
+  const v = document.getElementById('searchInput').value.trim().toLowerCase();
+  searchQuery = v;
+  document.getElementById('clearSearchBtn').classList.toggle('hidden', v.length === 0);
+  currentPage = 1;
+  renderPromptCards();
+}
+
+function quickSearch(term){
+  document.getElementById('searchInput').value = term;
+  activeCategory = "All Prompts";
+  modelFilterValue = "All Models";
+  document.getElementById('modelFilter').value = "All Models";
+  currentPage = 1;
+  renderCategoryPills();
+  handleSearch();
+  document.getElementById('directory').scrollIntoView({behavior:'smooth'});
+}
+
+function clearSearch(){
+  document.getElementById('searchInput').value = "";
+  searchQuery = "";
+  document.getElementById('clearSearchBtn').classList.add('hidden');
+  currentPage = 1;
+  renderPromptCards();
+}
+
+function handleModelFilter(){ modelFilterValue = document.getElementById('modelFilter').value; currentPage = 1; renderPromptCards(); }
+
+function toggleSavedFilter(){
+  showingSavedOnly = !showingSavedOnly;
+  const btn = document.getElementById('savedFilterBtn');
+  btn.setAttribute('aria-pressed', showingSavedOnly?'true':'false');
+  btn.classList.toggle('bg-amber-50', showingSavedOnly);
+  btn.classList.toggle('border-amber-400', showingSavedOnly);
+  currentPage = 1;
+  renderCategoryPills();
+  renderPromptCards();
+}
+
+function resetFilters(){
+  activeCategory = "All Prompts";
+  modelFilterValue = "All Models";
+  showingSavedOnly = false;
+  document.getElementById('modelFilter').value = "All Models";
+  document.getElementById('searchInput').value = "";
+  searchQuery = "";
+  document.getElementById('clearSearchBtn').classList.add('hidden');
+  document.getElementById('savedFilterBtn').setAttribute('aria-pressed','false');
+  document.getElementById('savedFilterBtn').classList.remove('bg-amber-50','border-amber-400');
+  currentPage = 1;
+  renderCategoryPills();
+  renderPromptCards();
+}
+
+function matchesModel(item, filter){
+  if(filter === 'All Models') return true;
+  if(filter === 'Visual') return /Midjourney|Video/i.test(item.model);
+  return item.model.toLowerCase().includes(filter.toLowerCase());
+}
+
+function getFilteredPrompts(){
+  const saved = getSaved();
+  return promptsData.filter(item => {
+    const okCat = activeCategory === "All Prompts" || item.category === activeCategory;
+    const okModel = matchesModel(item, modelFilterValue);
+    const okSaved = !showingSavedOnly || saved.includes(item.id);
+    const haystack = `${item.title} ${item.description} ${item.category} ${item.model} ${item.prompt}`.toLowerCase();
+    const okSearch = !searchQuery || haystack.includes(searchQuery);
+    return okCat && okModel && okSaved && okSearch;
+  });
+}
+
+function getModelBadgeStyle(m){
+  if(/Claude/i.test(m)) return "bg-amber-50 text-amber-800 border-amber-200";
+  if(/ChatGPT|GPT/i.test(m)) return "bg-emerald-50 text-emerald-800 border-emerald-200";
+  if(/Gemini/i.test(m)) return "bg-sky-50 text-sky-800 border-sky-200";
+  return "bg-purple-50 text-purple-800 border-purple-200";
+}
+
+function formatPromptWithHighlights(t){
+  const e = escapeHtml(t);
+  return e.replace(/\[([^\]]+)\]/g, '<span class="text-brand-300 font-semibold bg-brand-950/80 px-1 rounded">[$1]</span>');
+}
+
+function renderPromptCards(){
+  const filtered = getFilteredPrompts();
+  const total = filtered.length;
+  const totalPages = Math.max(1, Math.ceil(total / PER_PAGE));
+  if(currentPage > totalPages) currentPage = totalPages;
+  const start = (currentPage-1)*PER_PAGE;
+  const pageItems = filtered.slice(start, start+PER_PAGE);
+
+  document.getElementById('resultCount').textContent = total === 0
+    ? 'No Prompts'
+    : `Showing ${start+1}–${Math.min(start+PER_PAGE,total)} of ${total} Prompt${total===1?'':'s'}`;
+
+  const grid = document.getElementById('promptGrid');
+  const empty = document.getElementById('emptyState');
+  const pagBar = document.getElementById('paginationBar');
+
+  if(total === 0){
+    grid.classList.add('hidden');
+    empty.classList.remove('hidden');
+    pagBar.classList.add('hidden');
+    return;
+  }
+  empty.classList.add('hidden');
+  grid.classList.remove('hidden');
+
+  const saved = getSaved();
+  const userIds = new Set(getUserPrompts().map(p => p.id));
+
+  grid.innerHTML = pageItems.map(item => {
+    const isSaved = saved.includes(item.id);
+    const isUser = userIds.has(item.id);
+    return `<article class="group bg-white rounded-2xl border border-slate-200 shadow-sm hover:shadow-xl hover:-translate-y-0.5 hover:border-brand-300 transition-all flex flex-col justify-between overflow-hidden animate-fadeIn">
+      <div class="p-5 sm:p-6">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+          <div class="flex items-center gap-1.5 flex-wrap">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-brand-700 bg-brand-50 px-2.5 py-1 rounded-lg">${escapeHtml(item.category)}</span>
+            ${item.featured ? '<span class="text-[10px] font-bold uppercase tracking-wider text-rose-700 bg-rose-50 border border-rose-200 px-2 py-1 rounded-lg">★ Featured</span>' : ''}
+            ${isUser ? '<span class="text-[10px] font-bold uppercase tracking-wider text-emerald-700 bg-emerald-50 border border-emerald-200 px-2 py-1 rounded-lg">New</span>' : ''}
+          </div>
+          <div class="flex items-center gap-1.5">
+            <span class="text-[11px] font-semibold px-2.5 py-1 rounded-lg border ${getModelBadgeStyle(item.model)}">${escapeHtml(item.model)}</span>
+            <button onclick="toggleSavePrompt(${item.id}, event)" class="p-1.5 rounded-lg transition-colors ${isSaved ? 'text-amber-500 bg-amber-50' : 'text-slate-300 hover:text-amber-500 hover:bg-amber-50'}" aria-label="${isSaved?'Unsave':'Save'}" aria-pressed="${isSaved}">
+              <svg class="w-4 h-4" fill="${isSaved?'currentColor':'none'}" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 5a2 2 0 012-2h10a2 2 0 012 2v16l-7-3.5L5 21V5z"/></svg>
+            </button>
+          </div>
+        </div>
+        <h3 class="text-lg font-bold text-slate-900 leading-snug mb-2">${escapeHtml(item.title)}</h3>
+        <p class="text-sm text-slate-600 leading-relaxed mb-4">${escapeHtml(item.description)}</p>
+        <div class="relative bg-slate-900 rounded-xl p-3.5 border border-slate-800">
+          <div class="flex items-center justify-between text-[10px] uppercase tracking-wider text-slate-400 mb-1.5 font-semibold">
+            <span>Prompt Template</span><span class="text-slate-500">[brackets] = vars</span>
+          </div>
+          <div class="font-mono text-xs text-slate-200 leading-relaxed max-h-36 overflow-y-auto pr-1 whitespace-pre-wrap">${formatPromptWithHighlights(item.prompt)}</div>
+        </div>
+      </div>
+      <div class="px-5 py-3.5 bg-slate-50 border-t border-slate-100 flex items-center gap-2.5">
+        <button onclick="openCustomizeModal(${item.id})" class="flex-1 inline-flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-xl bg-white hover:bg-slate-100 text-slate-700 border border-slate-300 text-xs font-semibold">
+          <svg class="w-3.5 h-3.5 text-brand-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"/></svg>
+          Customize
+        </button>
+        <button id="copy-btn-${item.id}" onclick="copyDirectPrompt(${item.id})" class="flex-1 inline-flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-xs font-semibold shadow-sm active:scale-95">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
+          Copy
+        </button>
+      </div>
+    </article>`;
+  }).join('');
+
+  renderPagination(total, totalPages);
+}
+
+function renderPagination(total, totalPages){
+  const bar = document.getElementById('paginationBar');
+  const summary = document.getElementById('paginationSummary');
+  const buttons = document.getElementById('paginationButtons');
+  if(totalPages <= 1){ bar.classList.add('hidden'); return; }
+  bar.classList.remove('hidden');
+  summary.textContent = `Page ${currentPage} of ${totalPages}`;
+
+  const base = 'px-3 py-1.5 text-xs font-semibold rounded-lg border transition-colors';
+  const active = 'bg-brand-600 text-white border-brand-600';
+  const idle = 'bg-white text-slate-700 border-slate-300 hover:bg-slate-50';
+  const dis = 'bg-slate-100 text-slate-400 border-slate-200 cursor-not-allowed';
+
+  let html = `<button onclick="goToPage(${currentPage-1})" ${currentPage===1?'disabled':''} class="${base} ${currentPage===1?dis:idle}">Prev</button>`;
+
+  const pages = new Set([1, totalPages, currentPage, currentPage-1, currentPage+1]);
+  const sorted = [...pages].filter(p=>p>=1&&p<=totalPages).sort((a,b)=>a-b);
+  let last = 0;
+  sorted.forEach(p => {
+    if(p-last > 1) html += `<span class="px-1 text-slate-400 text-xs">…</span>`;
+    html += `<button onclick="goToPage(${p})" class="${base} ${p===currentPage?active:idle}" aria-current="${p===currentPage?'page':'false'}">${p}</button>`;
+    last = p;
+  });
+
+  html += `<button onclick="goToPage(${currentPage+1})" ${currentPage===totalPages?'disabled':''} class="${base} ${currentPage===totalPages?dis:idle}">Next</button>`;
+  buttons.innerHTML = html;
+}
+
+function goToPage(page){
+  const totalPages = Math.max(1, Math.ceil(getFilteredPrompts().length/PER_PAGE));
+  if(page < 1 || page > totalPages) return;
+  currentPage = page;
+  renderPromptCards();
+  document.getElementById('directory').scrollIntoView({behavior:'smooth', block:'start'});
+}
+
+function toggleSavePrompt(id, event){
+  if(event) event.stopPropagation();
+  const saved = getSaved();
+  const idx = saved.indexOf(id);
+  if(idx >= 0){ saved.splice(idx,1); showToast("Removed from saved."); }
+  else { saved.push(id); showToast("Saved!"); }
+  setSaved(saved);
+  updateSavedCount();
+  renderCategoryPills();
+  renderPromptCards();
+}
+
+function updateSavedCount(){ document.getElementById('savedCountBadge').textContent = getSaved().length; }
+
+async function copyTextToClipboard(text){
+  try {
+    if(navigator.clipboard && window.isSecureContext){
+      await navigator.clipboard.writeText(text);
+      return true;
+    }
+  } catch(e){}
+  try {
+    const ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.focus(); ta.select();
+    const ok = document.execCommand('copy');
+    document.body.removeChild(ta);
+    return ok;
+  } catch(e){ return false; }
+}
+
+function copyDirectPrompt(id){
+  const item = promptsData.find(p => p.id === id);
+  if(!item) return;
+  copyTextToClipboard(item.prompt).then(ok => {
+    const btn = document.getElementById(`copy-btn-${id}`);
+    if(ok && btn){
+      const orig = btn.innerHTML;
+      btn.classList.remove('bg-brand-600','hover:bg-brand-700');
+      btn.classList.add('bg-emerald-600','hover:bg-emerald-700');
+      btn.innerHTML = `<svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg><span>Copied!</span>`;
+      setTimeout(() => {
+        btn.classList.remove('bg-emerald-600','hover:bg-emerald-700');
+        btn.classList.add('bg-brand-600','hover:bg-brand-700');
+        btn.innerHTML = orig;
+      }, 2000);
+      showToast("Prompt copied!");
+    } else if(!ok){ showToast("Copy failed."); }
+  });
+}
+
+function openCustomizeModal(id){
+  const item = promptsData.find(p => p.id === id);
+  if(!item) return;
+  currentCustomizingPrompt = item;
+  document.getElementById('customModalCategory').textContent = `${item.category} • ${item.model}`;
+  document.getElementById('customModalTitle').textContent = item.title;
+
+  const matches = [...item.prompt.matchAll(/\[([^\]]+)\]/g)].map(m=>m[1]);
+  const unique = [...new Set(matches)];
+  const container = document.getElementById('variableInputsContainer');
+
+  if(unique.length === 0){
+    container.innerHTML = `<p class="text-xs text-slate-500 bg-slate-50 p-3 rounded-xl border border-slate-200">No bracketed placeholders. Edit preview directly.</p>`;
+  } else {
+    container.innerHTML = `<p class="text-xs font-semibold text-slate-600 mb-2">Fill in variables:</p>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+        ${unique.map((v,i) => `<div>
+          <label for="var-${i}" class="block text-[11px] font-bold text-slate-700 mb-1 truncate" title="${escapeHtml(v)}">${escapeHtml(v)}</label>
+          <input id="var-${i}" type="text" data-var-name="${escapeHtml(v)}" oninput="updateCustomizedPreview()" placeholder="Enter ${escapeHtml(v)}..." class="custom-var-input w-full px-3 py-2 text-xs rounded-xl border border-slate-300 focus:ring-2 focus:ring-brand-600 focus:outline-none">
+        </div>`).join('')}
+      </div>`;
+  }
+  document.getElementById('customPromptPreview').value = item.prompt;
+  updateCustomizedPreview();
+  openModal('customizeModal');
+  setTimeout(() => { const f = container.querySelector('input'); if(f) f.focus(); }, 100);
+}
+
+function updateCustomizedPreview(){
+  if(!currentCustomizingPrompt) return;
+  let text = currentCustomizingPrompt.prompt;
+  const inputs = document.querySelectorAll('.custom-var-input');
+  let remaining = 0;
+  inputs.forEach(input => {
+    const varName = input.getAttribute('data-var-name');
+    const val = input.value.trim();
+    if(val.length > 0 && varName){
+      const esc = varName.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      text = text.replace(new RegExp(`\\[${esc}\\]`,'g'), val);
+    } else { remaining++; }
+  });
+  document.getElementById('customPromptPreview').value = text;
+  const warn = document.getElementById('unfilledWarning');
+  if(remaining > 0){
+    warn.classList.remove('hidden');
+    warn.textContent = `⚠ ${remaining} unfilled`;
+  } else { warn.classList.add('hidden'); }
+}
+
+function copyCustomizedPrompt(){
+  const text = document.getElementById('customPromptPreview').value;
+  copyTextToClipboard(text).then(ok => {
+    if(ok){ closeModal('customizeModal'); showToast("Customized prompt copied!"); }
+    else { showToast("Copy failed."); }
+  });
+}
+
+function handlePromptSubmission(event){
+  event.preventDefault();
+  const p = {
+    id: Date.now(),
+    title: document.getElementById('newTitle').value.trim(),
+    category: document.getElementById('newCategory').value,
+    model: document.getElementById('newModel').value,
+    description: document.getElementById('newDesc').value.trim(),
+    prompt: document.getElementById('newPromptText').value.trim(),
+    featured: false
+  };
+  if(!p.title || !p.prompt) return;
+  promptsData.unshift(p);
+  const stored = getUserPrompts();
+  stored.unshift(p);
+  setUserPrompts(stored);
+  document.getElementById('submitPromptForm').reset();
+  closeModal('submitModal');
+  document.getElementById('heroTrustPill').textContent =
+    `${promptsData.length} Verified Prompts • GPT-4o, Claude 3.7, Gemini & Midjourney`;
+  activeCategory = p.category;
+  currentPage = 1;
+  renderCategoryPills();
+  renderPromptCards();
+  showToast("Prompt published!");
+}
+
+const legalContents = {
+  about: { title: "About PromptVault Pro", html: `<p><strong>PromptVault Pro</strong> is an independent curated library of tested AI prompts for professionals worldwide.</p>` },
+  contact: { title: "Contact Us", html: `<p>Editorial: editorial@promptvaultpro.example.com</p><p>Business: partners@promptvaultpro.example.com</p>` },
+  privacy: { title: "Privacy Policy", html: `<p>We use anonymized analytics. Google AdSense uses DART cookies. <a href="https://adssettings.google.com" target="_blank" class="text-brand-600 underline">Opt out</a>.</p><p>Prompt tools run locally. No prompt data is stored on our servers.</p>` },
+  terms: { title: "Terms", html: `<p>All prompts are free for personal, educational, and commercial use. AI outputs may be inaccurate — always review before business decisions.</p>` }
+};
+
+function openLegalModal(type){
+  const c = legalContents[type];
+  if(!c) return;
+  document.getElementById('legalModalTitle').textContent = c.title;
+  document.getElementById('legalModalBody').innerHTML = c.html;
+  openModal('legalModal');
+}
+
+function openModal(id){
+  lastFocusedBeforeModal = document.activeElement;
+  document.getElementById(id).classList.remove('hidden');
+  document.body.style.overflow = 'hidden';
+  setTimeout(() => {
+    const f = document.getElementById(id).querySelector('input, textarea, select, button');
+    if(f) f.focus();
+  }, 50);
+}
+
+function closeModal(id){
+  document.getElementById(id).classList.add('hidden');
+  const stillOpen = ['customizeModal','submitModal','legalModal'].some(x => !document.getElementById(x).classList.contains('hidden'));
+  if(!stillOpen) document.body.style.overflow = '';
+  if(lastFocusedBeforeModal && lastFocusedBeforeModal.focus) lastFocusedBeforeModal.focus();
+}
+
+window.addEventListener('click', e => {
+  ['customizeModal','submitModal','legalModal'].forEach(id => {
+    if(e.target === document.getElementById(id)) closeModal(id);
+  });
+});
+window.addEventListener('keydown', e => {
+  if(e.key === 'Escape') ['customizeModal','submitModal','legalModal'].forEach(id => closeModal(id));
+});
+
+let toastTimeout;
+function showToast(msg){
+  const t = document.getElementById('toastNotification');
+  document.getElementById('toastMessage').textContent = msg;
+  t.classList.remove('translate-y-20','opacity-0');
+  clearTimeout(toastTimeout);
+  toastTimeout = setTimeout(() => t.classList.add('translate-y-20','opacity-0'), 3000);
+}
+
+initApp();
+</script>
+</body>
+</html>
